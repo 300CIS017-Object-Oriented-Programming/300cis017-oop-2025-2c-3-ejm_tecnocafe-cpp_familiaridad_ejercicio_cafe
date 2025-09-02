@@ -202,3 +202,5 @@ Para entender el funcionamiento, se recomienda ejecutar el programa en este orde
 5. **Mejora la validación** para asegurar que los precios siempre sean positivos
 6. **Añade una nueva categoría de usuario** con un descuento diferente
 
+
+## Agrega una nueva linea de prueba 
